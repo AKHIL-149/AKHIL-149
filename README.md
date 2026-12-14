@@ -5,7 +5,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.akhilportfolio.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-akhil-mettu-51a48b277)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=q7-3G_wAAAAJ)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.akhilportfolio.com/resume/Venkata_Akhil_Mettu_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatakhil149@gmail.com)
 
 </div>
